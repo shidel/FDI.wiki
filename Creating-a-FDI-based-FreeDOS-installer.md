@@ -2,7 +2,7 @@
 _(The easy way)_
 ***
 Starting with _**FDI Preview 17**_, creating a FDI based build environment for deploying a customized release of _**FreeDOS 1.2+**_ is very easy. These instructions are for a _**Macintosh**_ using _**VirtualBox**_. However, the entire process can be ported without to much difficulty to other operating systems and virtual machine environments. 
-***
+### The FDI Build Environment
 Let's assume you already have downloaded and installed [VirtualBox](https://www.virtualbox.org).
 
 Now, head on over to <http://up.lod.bz/FDI> and download the latest Floppy image and at least one USB stick image. You will probably want both the [512mb](http://up.lod.bz/FDI-USB.zip) and the [32mb](http://up.lod.bz/FDI-SLIM.zip) images. 
@@ -44,6 +44,13 @@ Create a new virtual machine:
 You now have a _FDI_ based build environment that can reproduce the FreeDOS 1.2+ Floppy, Slim USB, USB and El Torito floppy images with any customizations you need. However, there is one more tweak you should make on
 a _Macintosh_. With _VirtualBox_ closed, locate the virtual machine and rename the _FreeDOS Builder-flat.vmdk_ file to use the **_img_** extension and edit it's reference in the _FreeDOS Builder.vmdk_ settings file to use the renamed file. When the virtual machine is **powered off**, this will allow you to mount the virtual drive that contains all of the _FreeDOS_ source packages by just double-clicking the **_img_** file.
 
+### Building the FreeDOS images
+Here comes the hard part.
+* Boot your _FDI Build_ virtual machine.
+* type **_mkfdi all_** and press return.
+* wait a while.
+* wait a little more.
+* once completed, shutdown the virtual machine
+* Except for the _CD image_ your done
 
-
-     
+The image files in that **FDIDEV** directory you made have been updated.     
