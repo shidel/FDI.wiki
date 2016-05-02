@@ -1,7 +1,7 @@
 ### Creating a FDI based FreeDOS installer from scratch
 _(The easy way)_
 ***
-Starting with _**FDI Preview 17**_, creating a FDI based build environment for deploying a customized release of _**FreeDOS 1.2+**_ is very easy. These instructions are for a _**Macintosh**_ using _**VirtualBox**_. However, the entire process can be ported without to much difficulty to other operating systems and virtual machine environments. 
+Starting with _**FDI Preview 17**_, creating a FDI based build environment for deploying a customized release of _**FreeDOS 1.2+**_ is very easy. These instructions are for a _**Macintosh**_ using _**VirtualBox**_. However, the entire process can be ported without to much difficulty to other operating systems and virtual machine environments. The whole process takes under 10 minutes. You can follow these instructions or watch the Youtube video [Building a FreeDOS 1.2+ Release](https://youtu.be/rKAq7HEQ1oE).
 ### The FDI Build Environment
 Let's assume you already have downloaded and installed [VirtualBox](https://www.virtualbox.org).
 
