@@ -14,3 +14,10 @@ Well, you are in luck. This is the FDI wiki.
   * [The Boot CD-ROM](https://github.com/shidel/FDI/wiki/Creating-a-FDI-based-FreeDOS-installer#creating-the-el-torito-boot-cd-rom)
 
 * [Hacking a FDI based FreeDOS installer USB stick](https://github.com/shidel/FDI/wiki/Hacking-a-FDI-based-FreeDOS-installer).
+
+* Custom FDI installer add-ons
+  * Adding a custom user prompt
+  * Adding a custom install process
+
+* FDI in depth
+  
