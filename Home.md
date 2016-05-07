@@ -5,6 +5,12 @@ Well, you are in luck. This is the FDI wiki.
 
 ***
 
-[Creating a FDI based FreeDOS installer from scratch](https://github.com/shidel/FDI/wiki/Creating-a-FDI-based-FreeDOS-installer). _(The easy way)_
+* [Creating a FDI based FreeDOS installer from scratch](https://github.com/shidel/FDI/wiki/Creating-a-FDI-based-FreeDOS-installer). _(The easy way)_
+  * [The FDI Build Environment](https://github.com/shidel/FDI/wiki/Creating-a-FDI-based-FreeDOS-installer#the-fdi-build-environment)
+  * [Update and adding packages](https://github.com/shidel/FDI/wiki/Creating-a-FDI-based-FreeDOS-installer#updating-your-application-packages)
+  * [Installed package lists](https://github.com/shidel/FDI/wiki/Creating-a-FDI-based-FreeDOS-installer#modifying-the-package-sets)
+  * [Versions and other settings](https://github.com/shidel/FDI/wiki/Creating-a-FDI-based-FreeDOS-installer#release-settings)
+  * [Building a release](https://github.com/shidel/FDI/wiki/Creating-a-FDI-based-FreeDOS-installer#building-the-freedos-images)
+  * [The Boot CD-ROM](https://github.com/shidel/FDI/wiki/Creating-a-FDI-based-FreeDOS-installer#creating-the-el-torito-boot-cd-rom)
 
-[Hacking a FDI based FreeDOS installer USB stick](https://github.com/shidel/FDI/wiki/Hacking-a-FDI-based-FreeDOS-installer).
+* [Hacking a FDI based FreeDOS installer USB stick](https://github.com/shidel/FDI/wiki/Hacking-a-FDI-based-FreeDOS-installer).
