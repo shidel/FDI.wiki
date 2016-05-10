@@ -19,5 +19,5 @@ Well, you are in luck. This is the FDI wiki.
   * Adding a custom user prompt
   * Adding a custom install process
 
-* FDI in depth
+* [FDI in Depth](https://github.com/shidel/FDI/wiki/FDI-in-Depth)
   
