@@ -20,4 +20,9 @@ Well, you are in luck. This is the FDI wiki.
   * Adding a custom install process
 
 * [FDI in Depth](https://github.com/shidel/FDI/wiki/FDI-in-Depth)
+
+* [FDI Roadmap](https://github.com/shidel/FDI/wiki/Roadmap)
+
+* [FDI Known Issues](https://github.com/shidel/FDI/wiki/Known-Issues)
+
   
