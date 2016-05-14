@@ -1,3 +1,5 @@
+**Please note: This Document is based on a much earlier revision of FDI and is Out-Of-Date.**
+
 ### Installer requirements.
 
 FreeCom and 1024 bytes free enviroment space. (/E:2048 recommended)<br>
