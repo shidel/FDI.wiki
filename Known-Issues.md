@@ -6,3 +6,4 @@
 * Cannot actually install from folder, **SYS** transfer fails. This could be worked around.  But, I'm not going to bother anytime soon.
 * Installer cannot run strictly from CD. **SYS** transfer fails. This is very similar to the previous item.
 * If the backup process does not generate an error, corrupt backups will not be detected. Backup file/archive integrity is not validated.
+* VirtualBox cannot install from CD Only. The installer prevents the attempt. The issue is not a problem with the installer. It may be an issue with VirtualBox, the boot configuration, a driver or the kernel. The problem has only been seen under VirtualBox when booting an El Torito CD-ROM. However, it appears to effect most programs (Like EDIT) and not just the installer or its utilities.
