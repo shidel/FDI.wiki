@@ -80,7 +80,7 @@ There is an additional package set called **PKG_FDI.LST** in the **FDI\SETTINGS*
 ### Release settings
 
 Release settings are contained in the **FDI\SETTINGS\VERSION.CFG** file. Here you can easily change items like
-the _Operating System Name_ and _Version_. Changes in this file effect will effect both the installer and the installed operating system. For example, if you were creating a FeeeDOS based Operating System called J-DOS, you could do something like this:
+the _Operating System Name_ and _Version_. Changes in this file effect will effect both the installer and the installed operating system. For example, if you were creating a FreeDOS based Operating System called J-DOS, you could do something like this:
 
 * PLATFORM=J-DOS
 * VERSION=1.0-RC1
@@ -105,7 +105,7 @@ This is fairly complicated to setup. So, I am only going to give some general in
   * The linux distribution is not important. I've been using _openSUSE Tumbleweed_.
   * It requires access to the Floppy and USB images that were updated by the FDI Build environment. If you cannot provide access to them on the _HOST_ machine, you will need to create an hard drive image to contain them and the created CD-ROM image.
   * Ensure mkisofs and any other required utilities are installed.
-  * Copy the **FDI/TOOLS/mkFDI-CD.sh** script to a convent location.
+  * Copy the **FDI/TOOLS/mkFDI-CD.sh** script to a convenient location.
 * Make sure the FDI Build environment is shutdown.
 * Boot the Linux CD Building environment.
 * From a terminal run the **mkFDI-CD.sh** bash script.
