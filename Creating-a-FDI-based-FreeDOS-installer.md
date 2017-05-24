@@ -7,7 +7,7 @@ Let's assume you already have downloaded and installed [VirtualBox](https://www.
 
 Now, head on over to <http://up.lod.bz/FDI> and download the latest Floppy image and at least one USB stick image. You will probably want both the [512mb](http://up.lod.bz/FDI-USB.zip) and the [32mb](http://up.lod.bz/FDI-SLIM.zip) images. 
 
-Extract all those zip files and move all of their files into the same directory. Avoid just using **FDI**, it can cause you problems later. Call it something like **FDIDEV**. 
+Extract all those zip files and move all of their files into the same directory. Avoid just using **FDI** as the directory name, it can cause you problems later. Call it something like **FDIDEV**. 
 
 Now, we will need two floppy images. So, copy the **FDI.img** floppy image to **FLOPPY.img**. 
 
