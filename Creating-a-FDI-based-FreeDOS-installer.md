@@ -5,7 +5,7 @@ Starting with _**FDI Preview 17**_, creating a FDI based build environment for d
 ### The FDI Build Environment
 Let's assume you already have downloaded and installed [VirtualBox](https://www.virtualbox.org).
 
-Now, head on over to <http://up.lod.bz/FDI> and download the latest Floppy image and at least one USB stick image. You will probably want both the [512mb](http://up.lod.bz/FDI-USB.zip) and the [32mb](http://up.lod.bz/FDI-SLIM.zip) images. 
+Now, head on over to <http://up.lod.bz/FDI> and download the latest Floppy image and at least one USB stick image. You will probably want both the [512mb](https://fd.lod.bz/releases/1.2/FD12FULL.zip) and the [32mb](https://fd.lod.bz/releases/1.2/FD12LITE.zip) images. 
 
 Extract all those zip files and move all of their files into the same directory. Avoid just using **FDI** as the directory name, it can cause you problems later. Call it something like **FDIDEV**. 
 
