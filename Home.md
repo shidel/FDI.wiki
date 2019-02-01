@@ -1,3 +1,5 @@
+## This wiki is outdated and much of it no longer applies to FreeDOS 1.3
+
 # Welcome to the FDI wiki!
 So, you want to learn more about FDI the FreeDOS Installer?
 
