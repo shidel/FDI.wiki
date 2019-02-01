@@ -1,3 +1,5 @@
+# This document is obsolete and only applies to FreeDOS 1.2
+
 ### Creating a FDI based FreeDOS installer from scratch
 _(The easy way)_
 ***
